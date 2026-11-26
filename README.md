@@ -8,6 +8,7 @@ Frontend developer from Baku, Azerbaijan, building responsive, modern web applic
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
@@ -16,6 +17,7 @@ Frontend developer from Baku, Azerbaijan, building responsive, modern web applic
 - **[caffecino](https://github.com/RavanGuliev/caffecino)** — coffee shop web app (JavaScript)
 - **[superfon](https://github.com/RavanGuliev/superfon)** — e-commerce frontend (JavaScript)
 - **[defnegroup](https://github.com/RavanGuliev/defnegroup-demo)** — company website (TypeScript)
+- **fincolgroup** — company website built with Next.js & TypeScript *(private repo)*
 - **[UmudRs.az](https://github.com/RavanGuliev/UmudRs.az)** — business website (HTML/CSS)
 
 ### 📫 Connect
