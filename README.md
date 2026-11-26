@@ -16,7 +16,7 @@ Frontend developer from Baku, Azerbaijan, building responsive, modern web applic
 ### 🚀 Featured Projects
 - **[caffecino](https://github.com/RavanGuliev/caffecino)** — coffee shop web app (JavaScript)
 - **[superfon](https://github.com/RavanGuliev/superfon)** — e-commerce frontend (JavaScript)
-- **[defnegroup](https://github.com/RavanGuliev/defnegroup-demo)** — company website (TypeScript)
+- **[defnegroup](https://github.com/RavanGuliev/defnegroup-demo)** — company website built with Next.js & TypeScript
 - **fincolgroup** — company website built with Next.js & TypeScript *(private repo)*
 - **[UmudRs.az](https://github.com/RavanGuliev/UmudRs.az)** — business website (HTML/CSS)
 
