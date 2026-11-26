@@ -14,6 +14,7 @@ Frontend developer from Baku, Azerbaijan, building responsive, modern web applic
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ### 🚀 Featured Projects
+- **[monaarte.az](https://monaarte.az)** — corporate website for a construction materials company, built with Laravel Blade & SCSS · [code](https://github.com/RavanGuliev/monaarte-frontend)
 - **[caffecino](https://github.com/RavanGuliev/caffecino)** — coffee shop web app (JavaScript)
 - **[superfon](https://github.com/RavanGuliev/superfon)** — e-commerce frontend (JavaScript)
 - **[defnegroup](https://github.com/RavanGuliev/defnegroup-demo)** — company website built with Next.js & TypeScript
