@@ -15,8 +15,8 @@ Frontend developer from Baku, Azerbaijan, building responsive, modern web applic
 ### 🚀 Featured Projects
 - **[caffecino](https://github.com/RavanGuliev/caffecino)** — coffee shop web app (JavaScript)
 - **[superfon](https://github.com/RavanGuliev/superfon)** — e-commerce frontend (JavaScript)
-- **[xercim-backend](https://github.com/RavanGuliev/xercim-backend)** — Laravel backend
-- **[employee-management-php](https://github.com/RavanGuliev/employee-management-php)** — employee management system (PHP)
+- **[defnegroup](https://github.com/RavanGuliev/defnegroup-demo)** — company website (TypeScript)
+- **[UmudRs.az](https://github.com/RavanGuliev/UmudRs.az)** — business website (HTML/CSS)
 
 ### 📫 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/ravanguliev)
