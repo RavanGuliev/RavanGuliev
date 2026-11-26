@@ -15,6 +15,7 @@ Frontend developer from Baku, Azerbaijan, building responsive, modern web applic
 
 ### 🚀 Featured Projects
 - **[monaarte.az](https://monaarte.az)** — corporate website for a construction materials company, built with Laravel Blade & SCSS · [code](https://github.com/RavanGuliev/monaarte-frontend)
+- **[DolPh Game](https://dolphlocal.vercel.app/)** — online store for games and digital products (in-game currency, e-pins, subscriptions) · [live demo](https://dolphlocal.vercel.app/)
 - **[caffecino](https://github.com/RavanGuliev/caffecino)** — coffee shop web app (JavaScript)
 - **[superfon](https://github.com/RavanGuliev/superfon)** — e-commerce frontend (JavaScript)
 - **[defnegroup](https://github.com/RavanGuliev/defnegroup-demo)** — company website built with Next.js & TypeScript
